@@ -1,0 +1,7 @@
+export const projectsData = [
+    { name: 'TopClimat.md', cat: { ro: 'Online Shop', en: 'Online Shop' }, desc: { ro: 'Magazin online de aparate de aer condiționat, 50+ produse, integrare Stripe și livrare automată.', en: 'AC online shop, 50+ products, Stripe integration and automatic delivery.' }, link: 'https://topclimat.md', img: '/images/topclimat.png', bg: '#071e11' },
+    { name: 'Stigmat.shop', cat: { ro: 'Magazin Online', en: 'Online shop' }, desc: { ro: 'Magazin online', en: 'Online shop' }, link: 'https://stigmat.shop', img: '/images/stigmat.png', bg: '#1a0e05' },
+    { name: 'Europe.uncovered', cat: 'Travel guide', desc: { ro: 'Ghid online pentru călătorii în Europa.', en: 'Online guide for holidays in Europe.' }, link: 'https://europeuncovered.com', img: '/images/europe.png', bg: '#080a1e' },
+    { name: 'Gudz Barbershop', cat: { ro: 'Website + Blog', en: 'Website + Blog' }, desc: { ro: 'Website de prezentare pentru Gudz Barbershop', en: 'Presentation website for Gudz Barbershop' }, link: 'https://gudz.md', img: '/images/gudz.png', bg: '#1e0a10' },
+    { name: 'acupuncturist.md', cat: { ro: 'Audit & Optimizare', en: 'Audit & Optimization' }, desc: { ro: 'Pagina web de prezentare + blog integrat.', en: 'Presentation web page + online blog' }, link: 'https://acupuncturist.md', img: '/images/acupuncturist.png', bg: '#0a0d1e' }
+]
